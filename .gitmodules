@@ -1,0 +1,12 @@
+[submodule "pc-software"]
+	path = pc-software
+	url = https://github.com/Reilly-W/pc-software.git
+[submodule "embedded"]
+	path = embedded
+	url = https://github.com/Reilly-W/embedded.git
+[submodule "Gateway"]
+	path = Gateway
+	url = https://github.com/Reilly-W/Gateway.git
+[submodule "pager-pcb"]
+	path = pager-pcb
+	url = https://github.com/Reilly-W/pager-pcb.git
